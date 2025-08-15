@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Ayush Sharma</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Header -->
+    <header>
+      <div class="logo">Portfolio</div>
+      <nav>
+        <button class="menu-btn"><i class="fas fa-bars"></i></button>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="floating-elements">
+        <div
+          class="floating-element"
+          style="
+            width: 100px;
+            height: 100px;
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+          "
+        ></div>
+        <div
+          class="floating-element"
+          style="
+            width: 150px;
+            height: 150px;
+            top: 60%;
+            left: 80%;
+            animation-delay: 2s;
+          "
+        ></div>
+        <div
+          class="floating-element"
+          style="
+            width: 80px;
+            height: 80px;
+            top: 80%;
+            left: 20%;
+            animation-delay: 4s;
+          "
+        ></div>
+        <div
+          class="floating-element"
+          style="
+            width: 120px;
+            height: 120px;
+            top: 30%;
+            left: 70%;
+            animation-delay: 6s;
+          "
+        ></div>
+      </div>
+
+      <div class="hero-content">
+        <h1>Hi, I'm <span class="glitch">Ayush Sharma</span></h1>
+        <div class="typing-text"><span id="typing-text"></span></div>
+        <p>
+          I have a strong foundation in web development and basic machine
+          learning. Currently exploring projects that blend creativity and logic
+          while sharpening my problem-solving skills.
+        </p>
+        <div class="btn-container">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+      </div>
+
+      <div class="hero-bg"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <!-- Profile Image -->
+        <div class="about-image">
+          <img src="profile_pic.jpg" alt="Profile Image" />
+        </div>
+
+        <!-- About Text -->
+        <div class="about-text">
+          <h3>Creative Developer & AI/ML Learner</h3>
+          <p>
+            I’m Ayush Sharma, a 2nd-year B.Tech student specializing in Computer
+            Science with AI & ML. I enjoy turning ideas into reality through
+            code and have a foundation in HTML, CSS, Tailwind, C, C++, Java,
+            Python, and the basics of Machine Learning. I’m passionate about
+            learning new technologies, sharpening my problem-solving skills, and
+            working on projects that challenge both creativity and logic.
+          </p>
+
+          <!-- Skills -->
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-icon">
+                <i class="fab fa-html5"></i>
+              </div>
+              <div>
+                <h4>Frontend</h4>
+                <p>HTML, CSS, Tailwind</p>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <div>
+                <h4>Programming</h4>
+                <p>C, C++, Java, Python</p>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">
+                <i class="fas fa-brain"></i>
+              </div>
+              <div>
+                <h4>AI/ML</h4>
+                <p>Basic Machine Learning</p>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">
+                <i class="fas fa-lightbulb"></i>
+              </div>
+              <div>
+                <h4>Soft Skills</h4>
+                <p>Problem-Solving, Logical Thinking</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="Project 1"
+            />
+          </div>
+          <div class="project-content">
+            <h3>Employee Salary Prediction</h3>
+            <p>
+              Implemented an AI-powered salary prediction system leveraging data-driven insights and regression algorithms.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Machine learning</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">pandas</span>
+            </div>
+            <div class="project-links">
+              <a href="https://colab.research.google.com/drive/1GHdPXPTv43euVAVzxxyp19c5XRt0m1WJ?usp=sharing"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/SAyush123/EmployeeSalary_Prediction_Model/blob/main/Employee_Salary_Prediction.ipynb"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="Project 3"
+            />
+          </div>
+          <div class="project-content">
+            <h3>Portfolio Template</h3>
+            <p>
+              A customizable portfolio template with animated elements, dark
+              mode, and 3D effects.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Three.js</span>
+              <span class="project-tag">GSAP</span>
+              <span class="project-tag">Sass</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Let's Work Together</h3>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Location</h4>
+                <p>Kanpur, Uttar Pradesh, India</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Email</h4>
+                <a href="mailto:ayushsraj123@gmail.com"
+                  >ayushsraj123@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Phone</h4>
+                <a href="tel:+917880917864">+91 7880917864</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <form id="contact-form">
+            <div class="form-group">
+              <input type="text" class="form-control" id="name" required />
+              <label for="name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-control" id="email" required />
+              <label for="email">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-control" id="subject" required />
+              <label for="subject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea class="form-control" id="message" required></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+          <div class="form-success">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message Sent!</h3>
+            <p>
+              Thank you for reaching out. I'll get back to you as soon as
+              possible.
+            </p>
+            <button class="btn" id="close-success">Close</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="social-links">
+        <a href="https://github.com/SAyush123" class="social-link"
+          ><i class="fab fa-github"></i
+        ></a>
+        <a
+          href="https://www.linkedin.com/in/ayush-sharma-b3b2b3376/"
+          class="social-link"
+          ><i class="fab fa-linkedin-in"></i
+        ></a>
+        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p>
+        <b>Note: </b
+        ><i
+          >This portfolio is crafted with AI tools & my prompt engineering
+          expertise — blending technology with creativity.</i
+        >
+      </p>
+      <p class="copyright">© 2025 Ayush Sharma. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
